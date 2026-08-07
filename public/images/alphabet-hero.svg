@@ -1,0 +1,48 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="400" fill="#f0f9ff"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="100" cy="80" r="40" fill="#dbeafe" opacity="0.6"/>
+  <circle cx="700" cy="320" r="50" fill="#fef3c7" opacity="0.6"/>
+  <circle cx="650" cy="100" r="30" fill="#fce7f3" opacity="0.6"/>
+  
+  <!-- Large decorative letters in background -->
+  <text x="50" y="120" font-family="Arial, sans-serif" font-size="80" font-weight="bold" fill="#c7d2fe" opacity="0.4">A</text>
+  <text x="680" y="280" font-family="Arial, sans-serif" font-size="80" font-weight="bold" fill="#fecaca" opacity="0.4">Z</text>
+  
+  <!-- Chalkboard/Whiteboard -->
+  <rect x="150" y="80" width="500" height="240" rx="20" fill="#1e293b" stroke="#334155" stroke-width="4"/>
+  
+  <!-- Alphabet on board -->
+  <text x="180" y="140" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#fbbf24">ABCDEFG</text>
+  <text x="180" y="190" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#60a5fa">HIJKLMN</text>
+  <text x="180" y="240" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#f472b6">OPQRSTU</text>
+  <text x="180" y="290" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#34d399">VWXYZ</text>
+  
+  <!-- Child figure 1 (left) -->
+  <circle cx="250" cy="350" r="20" fill="#fbbf24"/>
+  <rect x="240" y="370" width="20" height="30" fill="#3b82f6" rx="5"/>
+  <line x1="245" y1="375" x2="235" y2="390" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+  <line x1="255" y1="375" x2="265" y2="390" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Child figure 2 (right) -->
+  <circle cx="550" cy="350" r="20" fill="#f472b6"/>
+  <rect x="540" y="370" width="20" height="30" fill="#10b981" rx="5"/>
+  <line x1="545" y1="375" x2="535" y2="390" stroke="#10b981" stroke-width="4" stroke-linecap="round"/>
+  <line x1="555" y1="375" x2="565" y2="390" stroke="#10b981" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Stars decoration -->
+  <polygon points="100,30 105,45 120,45 110,55 115,70 100,60 85,70 90,55 80,45 95,45" fill="#fbbf24" opacity="0.8"/>
+  <polygon points="720,50 723,60 733,60 725,67 728,77 720,70 712,77 715,67 707,60 717,60" fill="#f472b6" opacity="0.8"/>
+  <polygon points="680,360 683,367 690,367 684,372 686,379 680,374 674,379 676,372 670,367 677,367" fill="#34d399" opacity="0.8"/>
+  
+  <!-- Book icon -->
+  <rect x="360" y="330" width="80" height="60" fill="#ef4444" rx="5"/>
+  <rect x="364" y="334" width="72" height="52" fill="#fecaca" rx="3"/>
+  <line x1="400" y1="334" x2="400" y2="386" stroke="#ef4444" stroke-width="2"/>
+  <text x="370" y="368" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ef4444">ABC</text>
+  
+  <!-- Welcome text at bottom -->
+  <text x="400" y="30" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#4f46e5" text-anchor="middle">Learn the Alphabet!</text>
+</svg>
